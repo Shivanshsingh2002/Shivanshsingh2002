@@ -46,8 +46,8 @@ I enjoy working with SQL, Python, data visualization, data cleaning, and explora
 
 ### 🤝 Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your professional email]
+- **LinkedIn:** https://www.linkedin.com/in/%20shivansh-singh-088649240
+- **Email:** shivanshmzp25@gmail.com
 
 ---
 
