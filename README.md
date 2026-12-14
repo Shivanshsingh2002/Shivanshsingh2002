@@ -96,13 +96,7 @@ I'm a Data Analyst passionate about transforming raw data into meaningful insigh
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Shivanshsingh2002&theme=tokyonight&hide_border=true)
 
----
 
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Shivanshsingh2002&theme=tokyonight&no-frame=true&margin-w=10)
-
----
 
 ### 💡 My Goal
 
